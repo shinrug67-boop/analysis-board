@@ -36,12 +36,12 @@ export const palette = {
   // grass/inGoalはグラデーション表現のためLight/Darkの2値を持つ。
   // grassStripe*はモウィング（芝刈り）ストライプ用に2系統の縞色を持つ。
   pitch: {
-    grassStripeLightTop: '#9cc093',
-    grassStripeLightBottom: '#94b98b',
-    grassStripeDarkTop: '#91b688',
-    grassStripeDarkBottom: '#89af80',
-    inGoalLight: '#80a779',
-    inGoalDark: '#6c9567',
+    grassStripeLightTop: '#86ae7c',
+    grassStripeLightBottom: '#7ca572',
+    grassStripeDarkTop: '#7aa36f',
+    grassStripeDarkBottom: '#709a66',
+    inGoalLight: '#6a9463',
+    inGoalDark: '#527b50',
     border: '#2c5a32',
     line: '#eaf5e6',
   },
