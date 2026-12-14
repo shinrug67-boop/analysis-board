@@ -21,7 +21,9 @@ export function useCsvData<T>(
     let cancelled = false
     const csvUrl = `${import.meta.env.BASE_URL}data/${fileName}`
 
-    fetch(csvUrl)
+    // GitHub PagesはCSVを最大10分キャッシュさせるため、毎回サーバーに更新有無を確認する
+    // （変更がなければ304が返るだけで再ダウンロードはしない）。
+    fetch(csvUrl, { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`データの取得に失敗しました (HTTP ${res.status})`)
         return res.text()
