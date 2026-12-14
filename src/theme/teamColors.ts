@@ -14,7 +14,7 @@ export const TEAM_COLORS: Record<string, string> = {
   'Tochigi Honda Heat': '#cc0000', // Honda Red（旧 Mie Honda Heat。集計時に現名称へ統一済み）
   'Mitsubishi Sagamihara Dynaboars': '#3c9a5f', // さがみはらグリーン
   'Saitama Wild Knights': '#2a5ca8', // 青
-  'Shizuoka BlueRevs': '#1a8fd1', // レヴズブルー
+  'Yamaha Shizuoka BlueRevs': '#1a8fd1', // レヴズブルー（旧 Shizuoka BlueRevs。集計時に現名称へ統一済み）
   'Tokyo Sungoliath': '#f0b400', // イエロー
   'Toshiba Brave Lupus Tokyo': '#9e1b32', // 赤（他の赤系チームと区別できるワイン寄りの赤）
   'Toyota Verblitz': '#1f5c3f', // 伝統のダークグリーン
@@ -41,7 +41,7 @@ const TEAM_SHORT_NAMES: Record<string, string> = {
   'Tochigi Honda Heat': 'Honda',
   'Mitsubishi Sagamihara Dynaboars': 'Mitsubishi',
   'Saitama Wild Knights': 'Saitama',
-  'Shizuoka BlueRevs': 'BlueRevs',
+  'Yamaha Shizuoka BlueRevs': 'BlueRevs',
   'Tokyo Sungoliath': 'Sungoliath',
   'Toshiba Brave Lupus Tokyo': 'Toshiba',
   'Toyota Verblitz': 'Toyota',

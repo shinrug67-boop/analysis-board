@@ -38,6 +38,7 @@ NEEDED_COLUMNS = [
 # （旧名称 -> 現在の名称。teamName / Opposision の両方に適用）
 TEAM_ALIASES = {
     "Mie Honda Heat": "Tochigi Honda Heat",  # 2027シーズンから改称
+    "Shizuoka BlueRevs": "Yamaha Shizuoka BlueRevs",  # 2027シーズンから表記変更
 }
 
 TEAM_FIELDNAMES = [
