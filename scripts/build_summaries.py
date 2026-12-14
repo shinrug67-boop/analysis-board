@@ -34,6 +34,12 @@ NEEDED_COLUMNS = [
     "ps_timestamp", "ps_endstamp",
 ]
 
+# 名称変更のあったチームは、全シーズンを現在の名称に統一して同一チームとして集計する。
+# （旧名称 -> 現在の名称。teamName / Opposision の両方に適用）
+TEAM_ALIASES = {
+    "Mie Honda Heat": "Tochigi Honda Heat",  # 2027シーズンから改称
+}
+
 TEAM_FIELDNAMES = [
     "match_id", "date", "season", "round", "team", "opponent", "is_home",
     "own_score", "opp_score", "result",
@@ -158,7 +164,8 @@ def process(input_path: str, competition: str):
                 continue
 
             fxid = row[i_fxid]
-            team = row[i_team]
+            team = TEAM_ALIASES.get(row[i_team], row[i_team])
+            opponent = TEAM_ALIASES.get(row[i_opp], row[i_opp])
             player_name = row[i_player]
             action = row[i_action]
             result = row[i_aresult]
@@ -170,7 +177,7 @@ def process(input_path: str, competition: str):
                 ts["date"] = to_iso_date(row[i_date])
                 ts["season"] = row[i_season]
                 ts["round"] = row[i_round]
-                ts["opponent"] = row[i_opp]
+                ts["opponent"] = opponent
                 ts["is_home"] = "Y" if is_home else "N"
                 ts["own_score"] = row[i_hft] if is_home else row[i_aft]
                 ts["opp_score"] = row[i_aft] if is_home else row[i_hft]
@@ -236,7 +243,7 @@ def process(input_path: str, competition: str):
                     ps["season"] = row[i_season]
                     ps["round"] = row[i_round]
                     ps["team"] = team
-                    ps["opponent"] = row[i_opp]
+                    ps["opponent"] = opponent
                     ps["player"] = player_name
                     ps["position"] = row[i_pos]
                     ps["shirt_number"] = row[i_shirt]
@@ -270,7 +277,7 @@ def process(input_path: str, competition: str):
                     "season": row[i_season],
                     "round": row[i_round],
                     "team": team,
-                    "opponent": row[i_opp],
+                    "opponent": opponent,
                     "player": player_name,
                     "x": row[i_x], "y": row[i_y],
                     "x_end": row[i_xe], "y_end": row[i_ye],

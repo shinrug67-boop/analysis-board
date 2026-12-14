@@ -11,7 +11,7 @@ export const TEAM_COLORS: Record<string, string> = {
   'Hanazono Kintetsu Liners': '#7a2331', // エンジ
   'Kobelco Kobe Steelers': '#b8452f', // 高炉の赤（赤系だが他チームと区別できる橙寄りの赤）
   'Kubota Spears': '#e8792c', // オレンジ
-  'Mie Honda Heat': '#cc0000', // Honda Red
+  'Tochigi Honda Heat': '#cc0000', // Honda Red（旧 Mie Honda Heat。集計時に現名称へ統一済み）
   'Mitsubishi Sagamihara Dynaboars': '#3c9a5f', // さがみはらグリーン
   'Saitama Wild Knights': '#2a5ca8', // 青
   'Shizuoka BlueRevs': '#1a8fd1', // レヴズブルー
@@ -38,7 +38,7 @@ const TEAM_SHORT_NAMES: Record<string, string> = {
   'Hanazono Kintetsu Liners': 'Kintetsu',
   'Kobelco Kobe Steelers': 'Kobelco Kobe',
   'Kubota Spears': 'Kubota',
-  'Mie Honda Heat': 'Honda',
+  'Tochigi Honda Heat': 'Honda',
   'Mitsubishi Sagamihara Dynaboars': 'Mitsubishi',
   'Saitama Wild Knights': 'Saitama',
   'Shizuoka BlueRevs': 'BlueRevs',

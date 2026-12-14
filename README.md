@@ -25,9 +25,9 @@ npm run preview  # ビルド成果物をローカルで確認
 生イベントログ（数GB、ローカルのみ・リポジトリ非対象）
         │  scripts/build_summaries.py
         ▼
-public/data/match_team_summary.csv   （656行、試合×チーム）
-public/data/match_player_summary.csv （約14,900行、試合×選手）
-public/data/kick_events.csv          （約20,400行、キック1本=1行）
+public/data/match_team_summary.csv   （664行、試合×チーム）
+public/data/match_player_summary.csv （約15,100行、試合×選手）
+public/data/kick_events.csv          （約20,700行、キック1本=1行）
         │  ブラウザでfetch
         ▼
 ダッシュボード表示
@@ -41,6 +41,8 @@ python3 scripts/build_summaries.py --input /path/to/生イベントログ.csv
 
 - `--competition`: 対象大会名（デフォルト `Japan Rugby League One D1`）。生データの`competitionName`列と完全一致する必要があります。
 - `--output-dir`: 出力先ディレクトリ（デフォルト `public/data`）
+
+チームの名称変更があった場合は、`scripts/build_summaries.py` の `TEAM_ALIASES` に「旧名称 → 現在の名称」を追加すると、全シーズンを同一チームとして集計します（例: Mie Honda Heat → Tochigi Honda Heat）。
 
 ### 集計指標の定義
 
