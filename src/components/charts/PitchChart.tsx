@@ -127,6 +127,21 @@ const PITCH_AREAS = [
   [{ coord: [FIELD_X[0], 100], itemStyle: { color: IN_GOAL_FILL } }, { coord: [FIELD_X[1], DEAD_Y[1]] }],
 ]
 
+// 矢印の太さ・矢じりサイズ。数試合分までは太く、本数が増えて重なりが目立つ場合は細くする
+// （FEW本以下で最大、MANY本以上で最小、その間は線形に補間）。
+const ARROW_FEW = 60
+const ARROW_MANY = 200
+const ARROW_WIDTH = { few: 2.5, many: 1.5 }
+const ARROW_HEAD = { few: 11, many: 8 }
+
+function arrowSize(count: number): { width: number; head: number } {
+  const ratio = Math.min(1, Math.max(0, (count - ARROW_FEW) / (ARROW_MANY - ARROW_FEW)))
+  return {
+    width: ARROW_WIDTH.few + (ARROW_WIDTH.many - ARROW_WIDTH.few) * ratio,
+    head: ARROW_HEAD.few + (ARROW_HEAD.many - ARROW_HEAD.few) * ratio,
+  }
+}
+
 interface KickTooltipParams {
   data?: { value?: KickEvent }
 }
@@ -205,9 +220,9 @@ export function PitchChart({ kicks }: PitchChartProps) {
             },
             value: k,
           })) as unknown as LinesSeriesOption['data'],
-          lineStyle: { width: 1.5, curveness: 0 },
+          lineStyle: { width: arrowSize(kicks.length).width, curveness: 0 },
           symbol: ['none', 'arrow'],
-          symbolSize: 8,
+          symbolSize: arrowSize(kicks.length).head,
         },
       ],
     }),

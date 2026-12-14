@@ -1,10 +1,10 @@
 /**
  * キッキングチャートでのキック種別（ActionTypeName）ごとの色分け。ユーザー指定の配色をベースに、
- * フィールドを濃い緑にした上でも視認できるよう明度を調整している
- * （特にBombは緑系のため濃い緑の背景に沈みやすく、Territorialも同様に明るめへ調整）。
+ * フィールドの緑の上でも視認できるよう明度を調整している
+ * （特にBombは緑系のため緑の背景に沈みやすく、Territorialも同様に明るめへ調整）。
  */
 export const KICK_TYPE_COLORS: Record<string, string> = {
-  Territorial: '#e0a824', // 暗め黄色（濃い緑の背景でも視認できる明るさに調整）
+  Territorial: '#e0a824', // 暗め黄色（緑の背景でも視認できる明るさに調整）
   'Touch Kick': '#ffffff', // 白
   'Cross Pitch': '#d4692a', // 暗めオレンジ
   Box: '#c96b93', // 暗めピンク
