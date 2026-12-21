@@ -20769,3 +20769,390 @@ match_id,date,season,round,team,opponent,player,x,y,x_end,y_end,kick_type,phase,
 953459,2026-12-13,2027,1,Yokohama Canon Eagles,Mitsubishi Sagamihara Dynaboars,Yuragi Muto,77,60,85,58,Low,Kick in Play,Collected Bounce,8
 953459,2026-12-13,2027,1,Yokohama Canon Eagles,Mitsubishi Sagamihara Dynaboars,Yuragi Muto,30,11,82,14,Territorial,Kick in Play,Caught Full,52
 953459,2026-12-13,2027,1,Yokohama Canon Eagles,Mitsubishi Sagamihara Dynaboars,Yuragi Muto,49,36,105,31,Territorial,Kick in Play,In Goal,56
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,37,59,59,51,Bomb,Kick in Play,Caught Full,23
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,58,61,94,67,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,51,37,71,57,Bomb,Kick in Play,Caught Full,29
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,91,19,93,0,Touch Kick,Penalty Kick,Kick in Touch (Full),19
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,32,13,55,0,Touch Kick,Penalty Kick,Kick in Touch (Full),27
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,36,49,80,68,Touch Kick,Penalty Kick,Kick in Touch (Full),48
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,63,13,86,0,Touch Kick,Penalty Kick,Kick in Touch (Full),27
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,25,48,58,68,Touch Kick,Penalty Kick,Kick in Touch (Full),39
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,35,40,82,67,Territorial,Kick in Play,Caught Full,54
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,23,47,47,68,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,58,61,84,68,Touch Kick,Penalty Kick,Kick in Touch (Full),26
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,90,43,94,68,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,76,26,94,0,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Atsushi Oshikawa,2,18,49,34,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),50
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Haruto Kida,37,2,59,7,Chip,Kick in Play,Collected Bounce,23
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Ippei Okada,17,13,26,0,Box,Kick in Play (Own 22),Kick in Touch (Full),16
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,5,18,45,15,Box,Kick in Play (Own 22),Caught Full,40
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,7,14,29,0,Box,Kick in Play (Own 22),Kick in Touch (Full),27
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,21,42,57,61,Territorial,Kick in Play (Own 22),Caught Full,41
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,50,7,69,10,Bomb,Kick in Play,Caught Full,19
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,59,13,83,10,Territorial,Kick in Play,Collected Bounce,24
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,22,23,58,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),43
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shaun Stevenson,2,44,21,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),31
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,57,16,79,6,Box,Kick in Play,Own Player - Collected,24
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,19,10,37,0,Box,Kick in Play (Own 22),Kick in Touch (Full),21
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,47,13,56,5,Box,Kick in Play,Own Player - Collected,12
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,22,14,38,11,Box,Kick in Play,Caught Full,16
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,15,10,26,0,Box,Kick in Play (Own 22),Kick in Touch (Full),15
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Shinobu Fujiwara,57,14,76,10,Box,Kick in Play,Own Player - Failed,20
+953462,2026-12-19,2027,2,Kubota Spears,Toyota Verblitz,Yuya Hirose,79,43,78,43,Low,Kick in Play,Error - Dead Ball,0
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Dylan Riley,59,57,77,68,Chip,Kick in Play,Kick in Touch (Bounce),21
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Dylan Riley,78,7,95,8,Territorial,Kick in Play,Own Player - Failed,18
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Hayata Taniyama,9,54,40,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),34
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Koki Takeyama,70,2,103,10,Chip,Kick in Play,In Goal,34
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Koki Takeyama,26,53,69,66,Territorial,Kick in Play,Collected Bounce,46
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Koki Takeyama,74,32,91,57,Cross Pitch,Kick in Play,Own Player - Collected,32
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Mark Nawaqanitawase,20,13,74,1,Territorial,Kick in Play (Own 22),Caught Full,56
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Mark Nawaqanitawase,3,47,53,48,Territorial,Kick in Play (Own 22),Collected Bounce,50
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Shu Hagihara,48,16,64,5,Box,Kick in Play,Pressure Error,19
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Taiki Koyama,46,18,76,12,Box,Kick in Play,Caught Full,30
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,8,27,37,3,Territorial,Kick in Play (Own 22),Caught Full,37
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,32,24,76,16,Territorial,Kick in Play,Caught Full,44
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,24,45,76,58,Territorial,Kick in Play,Caught Full,53
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,48,32,78,0,Touch Kick,Penalty Kick,Kick in Touch (Full),44
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,64,21,62,59,Cross Pitch,Kick in Play,Own Player - Collected,39
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,15,56,57,54,Territorial,Kick in Play (Own 22),Collected Bounce,42
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,7,56,37,68,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,28,41,75,63,Territorial,Kick in Play,Caught Full,52
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,28,64,57,54,Territorial,Kick in Play,Caught Full,31
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,57,19,77,28,Territorial,Kick in Play,Caught Full,22
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,59,45,83,33,Chip,Kick in Play,Collected Bounce,27
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,8,42,38,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),40
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,14,13,35,0,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,27,20,68,30,Territorial,Kick in Play,Caught Full,42
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,38,15,60,14,Territorial,Kick in Play,Caught Full,23
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,73,22,90,0,Touch Kick,Penalty Kick,Kick in Touch (Full),29
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,43,21,63,16,Bomb,Kick in Play,Caught Full,21
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,51,31,78,0,Touch Kick,Penalty Kick,Kick in Touch (Full),41
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,95,11,95,0,Touch Kick,Penalty Kick,Kick in Touch (Full),11
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,95,6,95,0,Touch Kick,Penalty Kick,Kick in Touch (Full),6
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,26,28,60,0,Touch Kick,Kick in Play,Kick in Touch (Bounce),45
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,34,20,60,0,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,45,35,70,58,Bomb,Kick in Play,Caught Full,34
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,55,29,70,26,Chip,Kick in Play,Pressure Error,15
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,18,20,48,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),37
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,40,32,40,32,Territorial,Kick in Play,Error - Charged Down,0
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,14,40,91,66,Territorial,Kick in Play (Own 22),Collected Bounce,81
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,3,38,25,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),38
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Takuya Yamasawa,37,34,39,0,Touch Kick,Kick in Play,Kick in Touch (Full),35
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Tom Parton,32,48,77,59,Bomb,Kick in Play,Caught Full,46
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Tom Parton,75,59,91,68,Low,Kick in Play,Kick in Touch (Bounce),18
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Tom Parton,32,41,61,53,Territorial,Kick in Play,Caught Full,31
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Tom Parton,17,14,69,10,Territorial,Kick in Play (Own 22),Collected Bounce,53
+953463,2026-12-19,2027,2,Saitama Wild Knights,Toshiba Brave Lupus Tokyo,Tom Parton,-2,20,25,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),34
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,26,37,6,45,Territorial,Kick in Play,Error - Charged Down,21
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,27,35,78,17,Territorial,Kick in Play,Caught Full,54
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,27,4,81,6,Territorial,Kick in Play,Caught Full,54
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,5,43,38,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),42
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,29,36,79,24,Touch Kick,Kick in Play,Other,52
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,33,2,75,2,Territorial,Kick in Play,Collected Bounce,42
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,66,1,89,15,Chip,Kick in Play,Caught Full,27
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Aphelele Fassi,25,33,76,26,Territorial,Kick in Play,Caught Full,52
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,31,39,81,48,Territorial,Kick in Play,Caught Full,51
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,21,37,40,68,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,28,19,52,0,Touch Kick,Penalty Kick,Kick in Touch (Full),31
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,78,22,90,0,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,13,45,45,68,Touch Kick,Penalty Kick,Kick in Touch (Full),39
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,26,19,77,15,Territorial,Kick in Play,Caught Full,52
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,-4,25,44,33,Territorial,Kick in Play (Own 22),Caught Full,48
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,9,57,28,68,Touch Kick,Penalty Kick,Kick in Touch (Full),22
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,45,20,77,1,Touch Kick,Penalty Kick,Kick in Touch (Full),38
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,46,44,55,30,Chip,Kick in Play,Collected Bounce,18
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,77,8,93,1,Touch Kick,Penalty Kick,Kick in Touch (Full),18
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,42,8,55,0,Touch Kick,Penalty Kick,Kick in Touch (Full),16
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,61,26,89,0,Touch Kick,Penalty Kick,Kick in Touch (Full),39
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,70,24,86,36,Chip,Kick in Play,Collected Bounce,21
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Hayata Nakao,78,15,91,0,Touch Kick,Penalty Kick,Kick in Touch (Full),20
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,6,43,22,68,Box,Kick in Play (Own 22),Kick in Touch (Full),31
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,19,54,35,68,Box,Kick in Play (Own 22),Kick in Touch (Full),21
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,21,49,34,68,Box,Kick in Play (Own 22),Kick in Touch (Full),23
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,18,37,54,54,Territorial,Kick in Play (Own 22),Collected Bounce,41
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,17,15,42,0,Box,Kick in Play (Own 22),Kick in Touch (Full),28
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,8,24,-5,25,Territorial,Kick in Play (Own 22),Error - Charged Down,13
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,25,18,57,14,Box,Kick in Play,Caught Full,32
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,11,12,29,0,Box,Kick in Play (Own 22),Kick in Touch (Full),22
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Kohei Takahashi,28,51,52,58,Box,Kick in Play,Caught Full,25
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Michael Collins,48,20,97,8,Territorial,Kick in Play,Collected Bounce,50
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Takuro Matsunaga,36,60,85,55,Territorial,Kick in Play,Caught Full,49
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Takuro Matsunaga,42,31,86,0,Touch Kick,Kick in Play,Kick in Touch (Bounce),54
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Takuro Matsunaga,39,53,82,54,Territorial,Kick in Play,Caught Full,43
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Takuro Matsunaga,10,15,39,2,Territorial,Kick in Play (Own 22),Collected Bounce,32
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Tjay Clarke,33,38,78,53,Territorial,Kick in Play,Caught Full,47
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Tjay Clarke,22,29,53,32,Territorial,Kick in Play (Own 22),Collected Bounce,31
+953463,2026-12-19,2027,2,Toshiba Brave Lupus Tokyo,Saitama Wild Knights,Yutaro Takahashi,25,52,46,57,Box,Kick in Play,Caught Full,22
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,29,23,78,10,Territorial,Kick in Play,Caught Full,50
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,70,24,94,0,Touch Kick,Penalty Kick,Kick in Touch (Full),34
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,15,43,41,55,Bomb,Kick in Play (Own 22),Own Player - Failed,29
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,19,35,9,49,Territorial,Kick in Play (Own 22),Error - Charged Down,18
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,69,27,90,0,Touch Kick,Penalty Kick,Kick in Touch (Full),34
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,6,13,44,0,Territorial,Kick in Play (Own 22),Caught Full,40
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,63,18,94,0,Touch Kick,Penalty Kick,Kick in Touch (Full),36
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,74,37,91,68,Touch Kick,Penalty Kick,Kick in Touch (Full),36
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,25,46,44,63,Bomb,Kick in Play,Pressure Error,26
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,9,55,36,68,Touch Kick,Penalty Kick,Kick in Touch (Full),29
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Aidan Morgan,36,51,66,68,Touch Kick,Penalty Kick,Kick in Touch (Full),34
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaisei Tamura,19,46,41,67,Box,Kick in Play (Own 22),Kick in Touch (Full),31
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaisei Tamura,11,53,37,58,Box,Kick in Play (Own 22),Caught Full,27
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,18,15,30,7,Box,Kick in Play (Own 22),Own Player - Collected,14
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,31,19,49,3,Box,Kick in Play,Own Player - Failed,24
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,50,15,68,3,Box,Kick in Play,Own Player - Collected,22
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,21,18,32,10,Bomb,Kick in Play (Own 22),Own Player - Collected,15
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,29,60,51,62,Box,Kick in Play,Collected Bounce,22
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Kaito Shigeno,18,52,39,64,Box,Kick in Play (Own 22),Collected Bounce,25
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Rikiya Matsuda,64,10,82,0,Touch Kick,Penalty Kick,Kick in Touch (Full),21
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Rikiya Matsuda,83,10,91,0,Touch Kick,Penalty Kick,Kick in Touch (Full),13
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Rikiya Matsuda,82,17,93,0,Touch Kick,Penalty Kick,Kick in Touch (Full),20
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Rikiya Matsuda,50,59,79,68,Touch Kick,Penalty Kick,Kick in Touch (Full),31
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Ryuji Noguchi,47,16,47,16,Chip,Kick in Play,Kick in Touch (Full),0
+953462,2026-12-19,2027,2,Toyota Verblitz,Kubota Spears,Siosaia Fifita,53,21,69,4,Territorial,Kick in Play,Collected Bounce,24
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,Ichigo Nakakusu,47,60,73,60,Bomb,Kick in Play,Own Player - Failed,26
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,Ichigo Nakakusu,63,10,87,0,Touch Kick,Penalty Kick,Kick in Touch (Full),26
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,Ichigo Nakakusu,89,13,91,0,Touch Kick,Penalty Kick,Kick in Touch (Full),13
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,Isaac Lucas,40,47,40,47,Touch Kick,Kick in Play,Error - Out of Play,0
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,57,14,65,13,Box,Kick in Play,Caught Full,8
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,23,56,36,63,Box,Kick in Play,Own Player - Collected,15
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,35,57,45,65,Box,Kick in Play,Pressure Error,13
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,45,15,61,10,Box,Kick in Play,Caught Full,17
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,60,9,84,5,Box,Kick in Play,Caught Full,24
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,69,7,77,12,Box,Kick in Play,Pressure Error,9
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,TJ Perenara,77,22,97,7,Chip,Kick in Play,Collected Bounce,25
+953467,2026-12-20,2027,2,BlackRams Tokyo,Kobelco Kobe Steelers,Taira Main,66,66,84,53,Low,Kick in Play,Collected Bounce,22
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Ataata Moeakiola,18,64,38,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),21
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Ataata Moeakiola,2,65,10,68,Territorial,Kick in Play (Own 22),Error - Charged Down,8
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,George Bridge,11,58,37,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),27
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Grant Williams,37,53,58,51,Box,Kick in Play,Caught Full,22
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Grant Williams,7,51,32,68,Box,Kick in Play (Own 22),Kick in Touch (Full),30
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Kanta Matsunaga,-2,45,29,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),39
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Timothy Lafaele,75,48,80,55,Low,Kick in Play,Own Player - Collected,9
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Timothy Lafaele,11,58,44,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),35
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Timothy Lafaele,7,17,45,9,Territorial,Kick in Play (Own 22),Collected Bounce,39
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Timothy Lafaele,22,10,64,21,Territorial,Kick in Play (Own 22),Collected Bounce,44
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Timothy Lafaele,13,61,38,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),26
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,14,52,44,60,Territorial,Kick in Play (Own 22),Collected Bounce,31
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,60,17,77,0,Touch Kick,Penalty Kick,Kick in Touch (Full),24
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,31,39,40,32,Chip,Kick in Play,Caught Full,11
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,12,58,53,68,Touch Kick,Penalty Kick,Kick in Touch (Full),41
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,55,54,75,68,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953467,2026-12-20,2027,2,Kobelco Kobe Steelers,BlackRams Tokyo,Yoshiki Omachi,80,58,92,68,Touch Kick,Penalty Kick,Kick in Touch (Full),16
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Brad Weber,7,43,39,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),41
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Brad Weber,21,51,55,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),37
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Brad Weber,43,12,61,16,Box,Kick in Play,Caught Full,19
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,31,34,77,50,Territorial,Kick in Play,Caught Full,49
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,21,52,60,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),42
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,46,33,65,41,Chip,Kick in Play,Caught Full,21
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,25,62,50,68,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,48,57,91,57,Territorial,Kick in Play,Collected Bounce,43
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,90,57,93,68,Touch Kick,Penalty Kick,Kick in Touch (Full),11
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,63,42,97,29,Chip,Kick in Play,Collected Bounce,36
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,42,52,78,68,Touch Kick,Penalty Kick,Kick in Touch (Full),40
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,50,10,79,9,Bomb,Kick in Play,Collected Bounce,30
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,48,40,79,16,Bomb,Kick in Play,Caught Full,39
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,42,15,70,9,Bomb,Kick in Play,Own Player - Failed,29
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,39,31,65,53,Bomb,Kick in Play,Pressure Error,34
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,85,42,101,30,Low,Kick in Play,Own Player - Failed,20
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,33,35,79,13,Territorial,Kick in Play,Caught Full,52
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,33,17,83,32,Territorial,Kick in Play,Collected Bounce,53
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,51,47,80,52,Territorial,Kick in Play,Collected Bounce,29
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,13,44,63,55,Territorial,Kick in Play (Own 22),Collected Bounce,51
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Jack Bowen,58,25,81,0,Touch Kick,Penalty Kick,Kick in Touch (Full),35
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Kota Iwamura,6,58,18,67,Box,Kick in Play (Own 22),Kick in Touch (Full),15
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Masayoshi Takezawa,24,8,75,9,Territorial,Kick in Play,Collected Bounce,51
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Satoshi Koizumi,39,25,39,25,Territorial,Kick in Play,Caught Full,0
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Satoshi Koizumi,86,66,91,67,Low,Kick in Play,Error - Charged Down,6
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Satoshi Koizumi,26,61,72,67,Territorial,Kick in Play,Caught Full,47
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Semisi Masirewa,40,28,77,5,Bomb,Kick in Play,Caught Full,43
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Semisi Masirewa,37,54,53,63,Bomb,Kick in Play,Collected Bounce,18
+953465,2026-12-20,2027,2,Mitsubishi Sagamihara Dynaboars,Yamaha Shizuoka BlueRevs,Semisi Masirewa,16,11,61,17,Territorial,Kick in Play (Own 22),Collected Bounce,46
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kazuya Yamamura,23,65,26,63,Low,Kick in Play,Collected Bounce,4
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kazuya Yamamura,26,51,70,66,Territorial,Kick in Play,Collected Bounce,47
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,25,51,54,58,Box,Kick in Play,Caught Full,30
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,51,31,69,57,Box,Kick in Play,Collected Bounce,32
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,55,18,55,18,Box,Kick in Play,Caught Full,1
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,10,48,11,49,Chip,Kick in Play (Own 22),Collected Bounce,1
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,49,54,64,65,Box,Kick in Play,Collected Bounce,19
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,22,11,38,11,Box,Kick in Play (Own 22),Caught Full,17
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,20,44,36,68,Box,Kick in Play (Own 22),Kick in Touch (Full),29
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,23,55,29,57,Box,Kick in Play,Own Player - Collected,7
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,31,48,47,46,Box,Kick in Play,Pressure Error,15
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,37,14,56,10,Box,Kick in Play,Pressure Error,19
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,53,57,81,62,Box,Kick in Play,Caught Full,28
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Kenta Fukuda,22,55,39,68,Box,Kick in Play (Own 22),Kick in Touch (Full),21
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Koki Miyasaka,19,10,48,10,Box,Kick in Play (Own 22),Caught Full,29
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Lomano Lemeki,5,60,50,58,Territorial,Kick in Play (Own 22),Caught Full,45
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Lomano Lemeki,24,13,74,15,Territorial,Kick in Play,Caught Full,50
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Lomano Lemeki,56,6,79,9,Low,Kick in Play,Own Player - Collected,23
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Lomano Lemeki,38,55,62,67,Touch Kick,Penalty Kick,Kick in Touch (Full),28
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Lomano Lemeki,49,44,49,44,Low,Kick in Play,Collected Bounce,0
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Pablo Matera,62,41,91,7,Territorial,Kick in Play,Collected Bounce,46
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,55,17,74,0,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,9,19,38,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),35
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,18,42,41,68,Touch Kick,Penalty Kick,Kick in Touch (Full),35
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,38,26,59,15,Bomb,Kick in Play,Caught Full,24
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,33,27,58,0,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Riku Kitahara,22,3,53,19,Territorial,Kick in Play (Own 22),Caught Full,35
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Rintaro Maruyama,50,27,52,0,Cross Pitch,Kick in Play,Kick in Touch (Bounce),27
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Tanielu Tele'a,14,47,54,56,Territorial,Kick in Play (Own 22),Caught Full,41
+953466,2026-12-20,2027,2,Tochigi Honda Heat,Urayasu D-Rocks,Tevita Li,30,1,50,10,Chip,Kick in Play,Collected Bounce,22
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Isaiah Punivai,18,35,62,65,Territorial,Kick in Play (Own 22),Caught Full,54
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Isaiah Punivai,36,38,38,7,Cross Pitch,Kick in Play,Pressure Error,32
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,James Lowe,48,25,66,23,Bomb,Kick in Play,Own Player - Collected,18
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,James Lowe,19,55,71,59,Territorial,Kick in Play (Own 22),Collected Bounce,53
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,52,53,74,53,Territorial,Kick in Play,Own Player - Failed,23
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,82,57,94,68,Touch Kick,Penalty Kick,Kick in Touch (Full),17
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,45,61,65,68,Touch Kick,Penalty Kick,Kick in Touch (Full),21
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,50,37,75,67,Touch Kick,Penalty Kick,Kick in Touch (Full),40
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,77,13,96,13,Low,Kick in Play,Collected Bounce,19
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,51,30,80,0,Touch Kick,Penalty Kick,Kick in Touch (Full),42
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kaleb Trask,49,57,50,68,Touch Kick,Kick in Play,Kick in Touch (Full),11
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kanji Shimokawa,89,25,99,24,Low,Kick in Play,Own Player - Collected,10
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Kohei Yasuda,21,65,59,42,Territorial,Kick in Play (Own 22),Caught Full,45
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,54,59,75,64,Box,Kick in Play,Caught Full,22
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,46,49,63,51,Box,Kick in Play,Caught Full,18
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,11,46,73,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Bounce),66
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,28,17,54,10,Box,Kick in Play,Caught Full,27
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,54,51,79,68,Box,Kick in Play,Collected Bounce,30
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,23,41,38,56,Box,Kick in Play,Caught Full,21
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,9,38,20,0,Cross Pitch,Kick in Play (Own 22),Kick in Touch (Bounce),41
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,33,49,53,56,Box,Kick in Play,Own Player - Collected,22
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,54,56,82,66,Box,Kick in Play,Collected Bounce,29
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,18,58,52,68,Box,Kick in Play (Own 22),Kick in Touch (Full),36
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,52,52,72,63,Box,Kick in Play,Caught Full,24
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,22,57,44,62,Territorial,Kick in Play (Own 22),Pressure Error,23
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,55,17,82,12,Box,Kick in Play,Caught Full,27
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,20,16,55,2,Box,Kick in Play (Own 22),Caught Full,38
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Masanori Miyao,17,53,57,65,Box,Kick in Play (Own 22),Caught Full,42
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,76,55,91,68,Touch Kick,Penalty Kick,Kick in Touch (Full),20
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,17,60,40,68,Touch Kick,Penalty Kick,Kick in Touch (Full),24
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,48,61,92,66,Touch Kick,Penalty Kick,Error - Territorial Loss,45
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,16,51,68,56,Territorial,Kick in Play (Own 22),Collected Bounce,52
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,74,60,89,68,Touch Kick,Penalty Kick,Kick in Touch (Full),17
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,69,41,87,58,Chip,Kick in Play,Collected Bounce,26
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,36,19,75,8,Territorial,Kick in Play,Caught Full,41
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,48,25,75,12,Territorial,Kick in Play,Caught Full,30
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,38,40,50,7,Cross Pitch,Kick in Play,Collected Bounce,36
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,28,32,31,38,Low,Kick in Play,Own Player - Collected,8
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,28,38,55,68,Touch Kick,Penalty Kick,Kick in Touch (Full),40
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,32,51,53,68,Touch Kick,Penalty Kick,Kick in Touch (Full),27
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,56,51,82,68,Touch Kick,Penalty Kick,Kick in Touch (Full),31
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,16,56,37,68,Touch Kick,Penalty Kick,Kick in Touch (Full),24
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Mikiya Takamoto,60,55,78,68,Touch Kick,Penalty Kick,Kick in Touch (Full),23
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Seiya Ozaki,37,7,83,15,Territorial,Kick in Play,Caught Full,47
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Seiya Ozaki,9,30,14,67,Cross Pitch,Kick in Play (Own 22),Own Player - Failed,38
+953464,2026-12-20,2027,2,Tokyo Sungoliath,Yokohama Canon Eagles,Seiya Ozaki,20,53,36,67,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),22
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,22,11,47,1,Touch Kick,Penalty Kick,Kick in Touch (Full),27
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,36,27,75,19,Territorial,Kick in Play,Collected Bounce,39
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,44,30,45,31,Cross Pitch,Kick in Play,Collected Bounce,1
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,62,20,92,1,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,11,31,37,4,Territorial,Kick in Play (Own 22),Caught Full,38
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,91,7,94,0,Touch Kick,Penalty Kick,Kick in Touch (Full),7
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,25,49,73,64,Territorial,Kick in Play,Collected Bounce,50
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,40,59,61,68,Touch Kick,Penalty Kick,Kick in Touch (Full),23
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,53,55,74,67,Touch Kick,Penalty Kick,Kick in Touch (Full),25
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,57,33,70,25,Chip,Kick in Play,Caught Full,16
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Otere Black,50,12,82,0,Touch Kick,Penalty Kick,Kick in Touch (Full),34
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,45,18,64,12,Box,Kick in Play,Collected Bounce,20
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,20,7,42,6,Box,Kick in Play (Own 22),Collected Bounce,22
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,21,14,33,10,Box,Kick in Play (Own 22),Collected Bounce,13
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,34,47,42,51,Box,Kick in Play,Caught Full,9
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,83,26,77,28,Cross Pitch,Kick in Play,Error - Charged Down,6
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,59,15,73,11,Box,Kick in Play,Collected Bounce,14
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,30,15,49,5,Box,Kick in Play,Caught Full,21
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,33,12,51,11,Box,Kick in Play,Caught Full,18
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,42,47,58,58,Box,Kick in Play,Pressure Error,19
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,44,18,65,3,Box,Kick in Play,Collected Bounce,25
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,20,15,47,11,Box,Kick in Play (Own 22),Own Player - Collected,27
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,28,20,29,20,Box,Kick in Play,Error - Out of Play,0
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,28,45,43,60,Box,Kick in Play,Own Player - Collected,22
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ren Iinuma,73,30,95,56,Box,Kick in Play,Collected Bounce,35
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,6,19,48,13,Territorial,Kick in Play (Own 22),Collected Bounce,43
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,50,43,97,12,Territorial,Kick in Play,Collected Bounce,57
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,12,10,53,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),42
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,15,65,48,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),34
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,27,11,27,11,Touch Kick,Kick in Play,Error - Out of Play,0
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,35,35,88,22,Territorial,Kick in Play,Collected Bounce,55
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Ryohei Yamanaka,17,7,48,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),32
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Takuhei Yasuda,53,3,75,4,Territorial,Kick in Play,Collected Bounce,21
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Takuya Shirae,64,18,68,14,Territorial,Kick in Play,Pressure Error,6
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,-2,13,-4,9,Territorial,Kick in Play (Own 22),Error - Charged Down,4
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,14,15,41,0,Touch Kick,Penalty Kick,Kick in Touch (Full),31
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,47,49,48,49,Touch Kick,Kick in Play,Error - Out of Play,1
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,72,39,97,57,Low,Kick in Play,Collected Bounce,31
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,86,31,102,2,Cross Pitch,Kick in Play,Own Player - Failed,34
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,57,35,72,9,Bomb,Kick in Play,Caught Full,31
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,67,44,79,67,Touch Kick,Penalty Kick,Kick in Touch (Full),27
+953466,2026-12-20,2027,2,Urayasu D-Rocks,Tochigi Honda Heat,Yuo Kim,19,59,18,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),9
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,18,19,56,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),43
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,76,41,92,65,Chip,Kick in Play,Own Player - Collected,29
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,21,11,40,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),22
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,39,29,39,29,Territorial,Kick in Play,Collected Bounce,0
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,7,34,53,63,Territorial,Kick in Play (Own 22),Caught Full,54
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,16,13,50,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),37
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,17,36,59,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),53
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Hunter Paisami,78,24,85,65,Cross Pitch,Kick in Play,Own Player - Collected,42
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,28,19,81,23,Territorial,Kick in Play,Collected Bounce,53
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,78,66,95,55,Chip,Kick in Play,Own Player - Failed,20
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,53,28,94,14,Territorial,Kick in Play,Collected Bounce,44
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,27,59,73,57,Territorial,Kick in Play,Caught Full,46
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,26,49,62,12,Territorial,Kick in Play,Collected Bounce,53
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Jock Campbell,28,3,28,42,Cross Pitch,Kick in Play,Own Player - Collected,40
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kaito Sugimoto,24,17,70,21,Territorial,Kick in Play,Collected Bounce,46
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kaito Sugimoto,31,46,87,56,Territorial,Kick in Play,Collected Bounce,57
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,30,39,56,44,Bomb,Kick in Play,Caught Full,27
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,33,46,64,63,Bomb,Kick in Play,Collected Bounce,36
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,64,46,81,68,Touch Kick,Penalty Kick,Kick in Touch (Full),28
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,93,58,95,68,Touch Kick,Penalty Kick,Kick in Touch (Full),10
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,92,56,94,68,Touch Kick,Penalty Kick,Kick in Touch (Full),13
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,50,15,76,0,Touch Kick,Penalty Kick,Kick in Touch (Full),30
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,3,17,33,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),35
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,-2,43,19,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),33
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,39,42,72,65,Bomb,Kick in Play,Caught Full,40
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,65,40,91,68,Touch Kick,Penalty Kick,Kick in Touch (Full),38
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,93,56,95,68,Touch Kick,Penalty Kick,Kick in Touch (Full),13
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,56,34,93,68,Touch Kick,Penalty Kick,Kick in Touch (Full),51
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,18,35,62,55,Territorial,Kick in Play (Own 22),Collected Bounce,48
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,19,48,10,40,Territorial,Kick in Play (Own 22),Error - Charged Down,12
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kakeru Okumura,7,17,40,0,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,12,49,73,53,Territorial,Kick in Play (Own 22),Caught Full,61
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,29,55,61,68,Touch Kick,Penalty Kick,Kick in Touch (Full),35
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,76,53,86,68,Touch Kick,Penalty Kick,Kick in Touch (Full),18
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,18,49,70,45,Territorial,Kick in Play (Own 22),Caught Full,52
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,6,40,30,68,Touch Kick,Penalty Kick,Kick in Touch (Full),37
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,52,15,75,0,Touch Kick,Penalty Kick,Kick in Touch (Full),28
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,85,14,90,0,Touch Kick,Penalty Kick,Kick in Touch (Full),15
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,19,34,47,0,Touch Kick,Penalty Kick,Kick in Touch (Full),44
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,40,36,79,44,Bomb,Kick in Play,Caught Full,41
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kenta Iemura,13,45,11,67,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),23
+953465,2026-12-20,2027,2,Yamaha Shizuoka BlueRevs,Mitsubishi Sagamihara Dynaboars,Kodai Okazaki,38,46,80,57,Territorial,Kick in Play,Caught Full,44
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,61,24,74,2,Box,Kick in Play,Pressure Error,25
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,11,10,46,0,Box,Kick in Play (Own 22),Kick in Touch (Full),36
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,28,23,49,10,Box,Kick in Play,Caught Full,25
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,26,13,52,5,Box,Kick in Play,Caught Full,27
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,57,54,86,68,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,22,15,22,15,Box,Kick in Play (Own 22),Error - Out of Play,0
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Asahi Doei,0,52,10,68,Box,Kick in Play (Own 22),Kick in Touch (Full),19
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Jesse Kriel,15,42,16,43,Territorial,Kick in Play (Own 22),Error - Charged Down,1
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,61,7,98,7,Territorial,Kick in Play,Collected Bounce,37
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,23,49,23,49,Box,Kick in Play,Error - Out of Play,0
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,33,50,88,47,Box,Kick in Play,Collected Bounce,55
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,32,9,52,10,Box,Kick in Play,Collected Bounce,20
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,49,50,70,58,Box,Kick in Play,Caught Full,23
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,46,46,73,49,Box,Kick in Play,Caught Full,27
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Koki Arai,53,14,81,15,Box,Kick in Play,Caught Full,28
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Kosho Muto,16,11,18,11,Territorial,Kick in Play (Own 22),Error - Charged Down,2
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Kosho Muto,40,10,67,19,Bomb,Kick in Play,Caught Full,28
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,16,42,34,68,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,19,46,58,55,Territorial,Kick in Play (Own 22),Caught Full,40
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,52,48,77,68,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,12,7,53,0,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),41
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,49,6,85,15,Territorial,Kick in Play,Collected Bounce,37
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,52,20,76,1,Touch Kick,Penalty Kick,Kick in Touch (Full),32
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,20,56,38,68,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),22
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,49,11,50,38,Bomb,Kick in Play,Collected Bounce,28
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Stephen Perofeta,22,5,49,0,Touch Kick,Penalty Kick,Kick in Touch (Full),28
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Yu Tamura,39,53,71,40,Territorial,Kick in Play,Caught Full,34
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Yuto Mori,50,43,57,55,Territorial,Kick in Play,Caught Full,15
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Yuto Mori,29,63,70,58,Territorial,Kick in Play,Caught Full,42
+953464,2026-12-20,2027,2,Yokohama Canon Eagles,Tokyo Sungoliath,Yuto Mori,20,55,46,67,Touch Kick,Kick in Play (Own 22),Kick in Touch (Full),29
