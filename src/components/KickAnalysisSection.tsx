@@ -12,7 +12,7 @@ function sortRounds(rounds: string[]): string[] {
 }
 
 /**
- * キッキングチャート一式（シーズン/チーム/ラウンドのローカル絞り込み＋フィールド図＋種別内訳）。
+ * キッキングチャート一式（シーズン/チーム/ラウンド/選手のローカル絞り込み＋フィールド図＋種別内訳）。
  * グローバルのチーム/シーズンSlicerとは独立して、この中で完結した状態を持つ。
  * ペナルティキックは対象外とし、Kick in Play / Kick in Play (Own 22) のみを扱う。
  */
@@ -39,10 +39,28 @@ export function KickAnalysisSection({ kicks }: { kicks: KickEvent[] }) {
   const [selectedRoundsOverride, setSelectedRoundsOverride] = useState<string[] | null>(null)
   const selectedRounds = selectedRoundsOverride ?? roundsForSelection
 
-  const filteredKicks = useMemo(
+  const roundKicks = useMemo(
     () =>
       inPlayKicks.filter((k) => k.season === season && k.team === team && selectedRounds.includes(k.round)),
     [inPlayKicks, season, team, selectedRounds],
+  )
+
+  // 選手の選択肢は、選択中のラウンドでキックのある選手のみ（キック本数の多い順）。
+  const playersForSelection = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const k of roundKicks) counts.set(k.player, (counts.get(k.player) ?? 0) + 1)
+    return [...counts.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([name, count]) => ({ name, count }))
+  }, [roundKicks])
+  // '' = 全選手表示。チーム/シーズンを切り替えたらリセットする。ラウンドの変更で選んだ選手が
+  // 選択肢からいなくなった場合も、空のチャートにせず全選手表示に戻す。
+  const [playerOverride, setPlayerOverride] = useState('')
+  const player = playersForSelection.some((p) => p.name === playerOverride) ? playerOverride : ''
+
+  const filteredKicks = useMemo(
+    () => (player ? roundKicks.filter((k) => k.player === player) : roundKicks),
+    [roundKicks, player],
   )
 
   const [selectedTypesOverride, setSelectedTypesOverride] = useState<string[] | null>(null)
@@ -62,12 +80,14 @@ export function KickAnalysisSection({ kicks }: { kicks: KickEvent[] }) {
           setSeasonOverride(s)
           setTeamOverride('')
           setSelectedRoundsOverride(null)
+          setPlayerOverride('')
         }}
         teams={teamsInSeason}
         team={team}
         onTeamChange={(t) => {
           setTeamOverride(t)
           setSelectedRoundsOverride(null)
+          setPlayerOverride('')
         }}
         rounds={roundsForSelection}
         selectedRounds={selectedRounds}
@@ -82,6 +102,9 @@ export function KickAnalysisSection({ kicks }: { kicks: KickEvent[] }) {
             roundsForSelection.length > 0 && roundsForSelection.every((r) => selectedRounds.includes(r))
           setSelectedRoundsOverride(allSelected ? [] : null)
         }}
+        players={playersForSelection}
+        player={player}
+        onPlayerChange={setPlayerOverride}
       />
       <div className="card">
         <h2>

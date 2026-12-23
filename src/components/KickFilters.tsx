@@ -12,10 +12,15 @@ interface KickFiltersProps {
   onToggleRound: (round: string) => void
   /** 全ラウンド選択中なら全解除、そうでなければ全選択にするトグル。 */
   onToggleAllRounds: () => void
+  /** 選択中のラウンドでキックのある選手（キック本数の多い順）。 */
+  players: { name: string; count: number }[]
+  /** '' = 全選手表示（絞り込みなし）。 */
+  player: string
+  onPlayerChange: (player: string) => void
 }
 
 /**
- * キッキングチャート専用のローカル絞り込みUI（シーズン→チーム→ラウンド）。
+ * キッキングチャート専用のローカル絞り込みUI（シーズン→チーム→ラウンド→選手）。
  * グローバルのSlicerとは独立（ラウンド粒度はこのセクションでしか使わないため）。
  */
 export function KickFilters({
@@ -29,6 +34,9 @@ export function KickFilters({
   selectedRounds,
   onToggleRound,
   onToggleAllRounds,
+  players,
+  player,
+  onPlayerChange,
 }: KickFiltersProps) {
   const { t } = useLanguage()
   const allRoundsSelected = rounds.length > 0 && rounds.every((r) => selectedRounds.includes(r))
@@ -51,6 +59,17 @@ export function KickFilters({
           {teams.map((teamOption) => (
             <option key={teamOption} value={teamOption}>
               {teamOption}
+            </option>
+          ))}
+        </select>
+      </div>
+      <div className="slicer__group">
+        <span className="slicer__label">{t('player')}</span>
+        <select className="select" value={player} onChange={(e) => onPlayerChange(e.target.value)}>
+          <option value="">{t('allPlayers')}</option>
+          {players.map((p) => (
+            <option key={p.name} value={p.name}>
+              {p.name}（{p.count}）
             </option>
           ))}
         </select>
