@@ -216,11 +216,17 @@ export function PitchChart({ kicks }: PitchChartProps) {
             ],
             lineStyle: {
               color: getKickTypeColor(k.kickType),
-              opacity: k.kickType === 'Touch Kick' ? 0.95 : 0.8,
+              opacity: 0.95,
             },
             value: k,
           })) as unknown as LinesSeriesOption['data'],
-          lineStyle: { width: arrowSize(kicks.length).width, curveness: 0 },
+          // 淡いフィールド上で白（Touch Kick）の矢印も輪郭が出るよう、うっすら影を付ける。
+          lineStyle: {
+            width: arrowSize(kicks.length).width,
+            curveness: 0,
+            shadowColor: 'rgba(0, 0, 0, 0.35)',
+            shadowBlur: 2,
+          },
           symbol: ['none', 'arrow'],
           symbolSize: arrowSize(kicks.length).head,
         },
