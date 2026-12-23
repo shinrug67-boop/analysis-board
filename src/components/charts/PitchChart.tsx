@@ -220,6 +220,8 @@ export function PitchChart({ kicks }: PitchChartProps) {
         {
           type: 'lines',
           coordinateSystem: 'cartesian2d',
+          // ピッチのライン（markLine/markPointの既定z=5）より上に矢印を描く。
+          z: 10,
           // valueにKickEvent全体を積んでツールチップで読み出す(echarts自体は実行時に任意の
           // 追加フィールドを許容するが、型定義は数値/配列前提のためここだけ型を緩めている)。
           data: kicks.map((k) => ({
