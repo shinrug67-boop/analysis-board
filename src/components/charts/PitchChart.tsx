@@ -31,7 +31,11 @@ function segment(p1: Point, p2: Point, width: number, dashed = false, label?: La
   return [
     {
       coord: p1,
-      lineStyle: { width, type: dashed ? ('dashed' as const) : ('solid' as const) },
+      lineStyle: {
+        width,
+        type: dashed ? ('dashed' as const) : ('solid' as const),
+        opacity: dashed ? palette.pitch.lineDashedOpacity : palette.pitch.lineOpacity,
+      },
       ...(label
         ? {
             label: {
@@ -87,9 +91,8 @@ const PITCH_LINES = [
   ]),
 ]
 
-// 上から下へのグラデーション（画面座標基準）。単色の芝生よりも矢印が視認しやすくなるよう
-// 明暗をつけている。
-function verticalGradient(light: string, dark: string) {
+// 縦方向のグラデーション（画面座標基準、offset 0 = 上端）。
+function verticalGradient(top: string, bottom: string) {
   return {
     type: 'linear' as const,
     x: 0,
@@ -97,34 +100,44 @@ function verticalGradient(light: string, dark: string) {
     x2: 0,
     y2: 1,
     colorStops: [
-      { offset: 0, color: light },
-      { offset: 1, color: dark },
+      { offset: 0, color: top },
+      { offset: 1, color: bottom },
     ],
   }
 }
 
-const GRASS_STRIPE_LIGHT = verticalGradient(palette.pitch.grassStripeLightTop, palette.pitch.grassStripeLightBottom)
-const GRASS_STRIPE_DARK = verticalGradient(palette.pitch.grassStripeDarkTop, palette.pitch.grassStripeDarkBottom)
-const IN_GOAL_FILL = verticalGradient(palette.pitch.inGoalLight, palette.pitch.inGoalDark)
-
-// モウィング（芝刈り）ストライプ。見た目の余白部分も含めキャンバス全体を緑で埋める
+// モウィング（芝刈り）ストライプ。幅7mで交互に並べ、見た目の余白部分も含めキャンバス全体を緑で埋める
 // （タッチライン際の"22"ラベルや、タッチを割ったキックの矢印の先が余白に落ちても
 // 見えなくならないようにするため）。実際のフィールド境界はライン（枠線）の方で示す。
-const STRIPE_COUNT = 9
-const STRIPE_WIDTH = (AXIS_X[1] - AXIS_X[0]) / STRIPE_COUNT
+const STRIPE_WIDTH = 7
+const STRIPE_COUNT = Math.ceil((AXIS_X[1] - AXIS_X[0]) / STRIPE_WIDTH)
 const GRASS_STRIPES = Array.from({ length: STRIPE_COUNT }, (_, i) => [
   {
     coord: [AXIS_X[0] + i * STRIPE_WIDTH, AXIS_Y[0]] as Point,
-    itemStyle: { color: i % 2 === 0 ? GRASS_STRIPE_LIGHT : GRASS_STRIPE_DARK },
+    itemStyle: { color: i % 2 === 0 ? palette.pitch.grassStripeLight : palette.pitch.grassStripeDark },
   },
-  { coord: [AXIS_X[0] + (i + 1) * STRIPE_WIDTH, AXIS_Y[1]] as Point },
+  { coord: [Math.min(AXIS_X[1], AXIS_X[0] + (i + 1) * STRIPE_WIDTH), AXIS_Y[1]] as Point },
 ])
 
-// インゴールを少し濃い緑で塗り分ける（ストライプの上から重ねる）。
+// インゴールは、デッドボールライン側の濃い緑からトライライン側の芝の色へのグラデーション。
+// 画面上は上が敵陣（y=100〜110）、下が自陣（y=-10〜0）。
+const IN_GOAL_STYLE = { opacity: palette.pitch.inGoalOpacity }
 const PITCH_AREAS = [
   ...GRASS_STRIPES,
-  [{ coord: [FIELD_X[0], DEAD_Y[0]], itemStyle: { color: IN_GOAL_FILL } }, { coord: [FIELD_X[1], 0] }],
-  [{ coord: [FIELD_X[0], 100], itemStyle: { color: IN_GOAL_FILL } }, { coord: [FIELD_X[1], DEAD_Y[1]] }],
+  [
+    {
+      coord: [FIELD_X[0], DEAD_Y[0]],
+      itemStyle: { ...IN_GOAL_STYLE, color: verticalGradient(palette.pitch.grassStripeLight, palette.pitch.inGoalDark) },
+    },
+    { coord: [FIELD_X[1], 0] },
+  ],
+  [
+    {
+      coord: [FIELD_X[0], 100],
+      itemStyle: { ...IN_GOAL_STYLE, color: verticalGradient(palette.pitch.inGoalDark, palette.pitch.grassStripeLight) },
+    },
+    { coord: [FIELD_X[1], DEAD_Y[1]] },
+  ],
 ]
 
 // 矢印の太さ・矢じりサイズ。数試合分までは太く、本数が増えて重なりが目立つ場合は細くする
@@ -220,13 +233,7 @@ export function PitchChart({ kicks }: PitchChartProps) {
             },
             value: k,
           })) as unknown as LinesSeriesOption['data'],
-          // 淡いフィールド上で白（Touch Kick）の矢印も輪郭が出るよう、うっすら影を付ける。
-          lineStyle: {
-            width: arrowSize(kicks.length).width,
-            curveness: 0,
-            shadowColor: 'rgba(0, 0, 0, 0.35)',
-            shadowBlur: 2,
-          },
+          lineStyle: { width: arrowSize(kicks.length).width, curveness: 0, cap: 'round' },
           symbol: ['none', 'arrow'],
           symbolSize: arrowSize(kicks.length).head,
         },

@@ -31,19 +31,18 @@ export const palette = {
   },
   // ラグビーフィールド図（PitchChart）専用の配色。実物のピッチを模した表現のため、
   // 通常のチャート配色ルールとは別枠で扱う。
-  // 彩度を抑えた淡めの緑にして、矢印の色がフィールドより前に見えるようにしている。
-  // 白色のTouch Kick矢印は影（PitchChart側）で輪郭を出して視認性を保っている。
-  // grass/inGoalはグラデーション表現のためLight/Darkの2値を持つ。
-  // grassStripe*はモウィング（芝刈り）ストライプ用に2系統の縞色を持つ。
+  // 別途作成しているキッキングマップ（HTML版）と同じ配色にそろえている。
+  // grassStripe*は幅7mで交互に並べるモウィング（芝刈り）ストライプの2色。
+  // インゴールはデッドボールライン側のinGoalDarkから芝の色へのグラデーション（不透明度85%）。
   pitch: {
-    grassStripeLightTop: '#a3c59a',
-    grassStripeLightBottom: '#9bbe92',
-    grassStripeDarkTop: '#98bb8f',
-    grassStripeDarkBottom: '#90b487',
-    inGoalLight: '#87ad80',
-    inGoalDark: '#73996d',
+    grassStripeLight: '#7aae73',
+    grassStripeDark: '#6ca266',
+    inGoalDark: '#3f7046',
+    inGoalOpacity: 0.85,
     border: '#2c5a32',
-    line: '#eaf5e6',
+    line: '#ffffff',
+    lineOpacity: 0.95,
+    lineDashedOpacity: 0.7,
   },
 } as const
 

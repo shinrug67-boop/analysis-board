@@ -1,15 +1,16 @@
 /**
- * キッキングチャートでのキック種別（ActionTypeName）ごとの色分け。ユーザー指定の色相をベースに、
- * 淡い緑のフィールドの上で目立つよう濃い色にしている（背景とのコントラスト比 おおむね2〜4）。
+ * キッキングチャートでのキック種別（ActionTypeName）ごとの色分け。別途作成しているキッキングマップ
+ * （HTML版、Sportscode由来の種別名）と同じ配色にそろえている。対応: Tower→Bomb、Nose→Box、
+ * Low & Chip→Low。ChipはOptaではLowと別種別のため、区別できるよう紫を残している。
  */
 export const KICK_TYPE_COLORS: Record<string, string> = {
-  Territorial: '#986600', // 濃い黄土色
+  Territorial: '#d7aa44', // 黄
   'Touch Kick': '#ffffff', // 白
-  'Cross Pitch': '#b8460f', // 濃いオレンジ
-  Box: '#a8336a', // 濃いピンク
-  Bomb: '#2f7d12', // 濃い緑（淡い緑の背景より十分暗くして区別）
-  Low: '#086f94', // 濃い水色
-  Chip: '#6a2fa6', // 濃い紫
+  'Cross Pitch': '#c66f3a', // オレンジ
+  Box: '#bd7092', // ピンク（HTML版のNose）
+  Bomb: '#94d669', // 緑（HTML版のTower）
+  Low: '#7fd1e7', // 水色（HTML版のLow & Chip）
+  Chip: '#9a6cc2', // 紫（HTML版ではLowと同色だが、区別のため独自色）
 }
 
 const FALLBACK_COLOR = '#898781'
