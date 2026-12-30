@@ -25,9 +25,9 @@ npm run preview  # ビルド成果物をローカルで確認
 生イベントログ（数GB、ローカルのみ・リポジトリ非対象）
         │  scripts/build_summaries.py
         ▼
-public/data/match_team_summary.csv   （680行、試合×チーム）
-public/data/match_player_summary.csv （約15,400行、試合×選手）
-public/data/kick_events.csv          （約21,200行、キック1本=1行）
+public/data/match_team_summary.csv   （692行、試合×チーム）
+public/data/match_player_summary.csv （約15,700行、試合×選手）
+public/data/kick_events.csv          （約21,500行、キック1本=1行）
         │  ブラウザでfetch
         ▼
 ダッシュボード表示
